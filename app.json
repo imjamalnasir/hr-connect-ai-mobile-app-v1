@@ -23,7 +23,8 @@
     "web": {
       "favicon": "./assets/favicon.png",
       "name": "HRConnect.AI",
-      "themeColor": "#6C3845"
+      "themeColor": "#6C3845",
+      "output": "single"
     },
     "plugins": [
       "expo-font",

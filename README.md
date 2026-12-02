@@ -57,6 +57,46 @@ The app runs in **demo mode**: all data is in memory and resets when you reload.
 
 In demo mode, the reset code on Forgot Password is always `123456`.
 
+## Deploy the web build to Vercel
+
+The web version can be hosted on Vercel as a static site. The native iOS and Android apps can't; those go through EAS Build and the app stores.
+
+`vercel.json` already sets the build command (`npx expo export -p web`), the output folder (`dist`), and a rewrite that sends every path to `index.html`. With that rewrite, deep links such as `/leave` and page refreshes work instead of returning 404.
+
+**Option A, Vercel CLI:**
+
+```bash
+cd mobile-app
+```
+
+```bash
+npx vercel
+```
+
+The first run asks you to log in and confirm the project settings, which are taken from `vercel.json`. It then gives you a preview URL. To publish to production:
+
+```bash
+npx vercel --prod
+```
+
+**Option B, Git:** push the repo to GitHub, GitLab or Bitbucket. In Vercel, choose **Add New → Project**, import the repo, and set **Root Directory** to `mobile-app`. Keep the build settings that come from `vercel.json`.
+
+To build and test locally first:
+
+```bash
+npm run build:web
+```
+
+```bash
+npx serve -s dist
+```
+
+Things to know:
+
+- **Demo data only.** The app runs in demo mode, so it needs no backend or environment variables.
+- **Reloads reset everything.** A reload signs you out and resets the demo data, because state is held in memory.
+- **The URL is public.** Anyone with it can open the demo, but it shows only fake data.
+
 ## What's in it
 
 | Area | Screens |
