@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "HRConnect.AI",
+    "slug": "hrconnect-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ai.hrconnect.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#6C3845",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "ai.hrconnect.mobile"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "HRConnect.AI",
+      "themeColor": "#6C3845"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-status-bar"
+    ],
+    "scheme": "hrconnect"
+  }
+}

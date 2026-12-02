@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1916" width="1600" height="1916" font-family="Inter, -apple-system, Segoe UI, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B97A8A"/></marker>
+<style>.t{font-size:13.5px;font-weight:600} .s{font-size:11.5px} .l{font-size:10.5px;fill:#6C3845;font-weight:500} .a{fill:none;stroke:#B97A8A;stroke-width:1.5} .lane{fill:#FAF8F9;stroke:#E8E2E4} .lt{font-size:11px;font-weight:700;letter-spacing:.8px;fill:#65656F}</style></defs>
+<rect width="1600" height="1916" fill="#FFFFFF"/>
+<text x="20" y="38" font-size="22" font-weight="700" fill="#251F21">HRConnect<tspan fill="#6C3845">.AI</tspan> mobile: screen map &amp; navigation</text>
+<text x="20" y="62" font-size="12.5" fill="#65656F">Bottom tabs: Home · Leave · Pay · Claims · More. Each lane reads left to right: entry screen, then the screens and forms it opens.</text>
+<rect x="920" y="40" width="18" height="18" rx="5" fill="#6C3845" stroke="#4F2832"/><text x="946" y="54" class="s" fill="#251F21">Tab / entry</text><rect x="1052" y="40" width="18" height="18" rx="5" fill="#FFFFFF" stroke="#D9C8CC"/><text x="1078" y="54" class="s" fill="#251F21">Pushed screen</text><rect x="1184" y="40" width="18" height="18" rx="5" fill="#FEF4E2" stroke="#E8A33A"/><text x="1210" y="54" class="s" fill="#251F21">Modal form</text><rect x="1316" y="40" width="18" height="18" rx="5" fill="#F4ECEE" stroke="#6C3845"/><text x="1342" y="54" class="s" fill="#251F21">Sign-in</text><rect x="1448" y="40" width="18" height="18" rx="5" fill="#E8F1FE" stroke="#2A85F5"/><text x="1474" y="54" class="s" fill="#251F21">Manager / HR</text>
+<rect x="10" y="86" width="1580" height="182" rx="16" class="lane"/>
+<text x="26" y="108" class="lt">SIGNED OUT</text>
+<rect x="30" y="151.0" width="222" height="50" rx="12" fill="#F4ECEE" stroke="#6C3845" stroke-width="1.4"/>
+<text x="44" y="171.0" class="t" fill="#251F21">Login</text>
+<text x="44" y="188.0" class="s" fill="#65656F">email + password · demo accounts</text>
+<path d="M252,176.0 H266 V143.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="136.0" class="l" text-anchor="middle">Forgot password?</text>
+<rect x="362" y="118" width="222" height="50" rx="12" fill="#F4ECEE" stroke="#6C3845" stroke-width="1.4"/>
+<text x="376" y="138" class="t" fill="#251F21">Forgot Password</text>
+<text x="376" y="155" class="s" fill="#65656F">email → 6-digit OTP → new password</text>
+<path d="M584,143.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="136.0" class="l" text-anchor="middle">Update Password</text>
+<rect x="694" y="118" width="222" height="50" rx="12" fill="#F4ECEE" stroke="#6C3845" stroke-width="1.4"/>
+<text x="708" y="148" class="t" fill="#251F21">Back to Login</text>
+<path d="M252,176.0 H266 V209.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="202.0" class="l" text-anchor="middle">first sign-in</text>
+<rect x="362" y="184" width="222" height="50" rx="12" fill="#F4ECEE" stroke="#6C3845" stroke-width="1.4"/>
+<text x="376" y="204" class="t" fill="#251F21">Activate Account</text>
+<text x="376" y="221" class="s" fill="#65656F">temporary → new password</text>
+<path d="M584,209.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="202.0" class="l" text-anchor="middle">Activate &amp; Sign In</text>
+<rect x="694" y="184" width="222" height="50" rx="12" fill="#6C3845" stroke="#4F2832" stroke-width="1.4"/>
+<text x="708" y="204" class="t" fill="#FFFFFF">Home tab</text>
+<text x="708" y="221" class="s" fill="#E9DCE0">signed in</text>
+<rect x="10" y="280" width="1580" height="248" rx="16" class="lane"/>
+<text x="26" y="302" class="lt">TAB 1 · HOME</text>
+<rect x="30" y="378.0" width="222" height="50" rx="12" fill="#6C3845" stroke="#4F2832" stroke-width="1.4"/>
+<text x="44" y="398.0" class="t" fill="#FFFFFF">Home</text>
+<text x="44" y="415.0" class="s" fill="#E9DCE0">My dashboard</text>
+<path d="M252,403.0 H266 V337.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="330.0" class="l" text-anchor="middle">KPI tiles</text>
+<rect x="362" y="312" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="332" class="t" fill="#251F21">Leave · Payslip · Claims</text>
+<text x="376" y="349" class="s" fill="#65656F">Leave Balance, Latest Net Pay, Pending…</text>
+<path d="M584,337.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="330.0" class="l" text-anchor="middle">Quick Actions</text>
+<rect x="694" y="312" width="222" height="50" rx="12" fill="#FEF4E2" stroke="#E8A33A" stroke-width="1.4"/>
+<text x="708" y="332" class="t" fill="#251F21">Apply Leave · Submit Expense</text>
+<text x="708" y="349" class="s" fill="#65656F">Request Advance · Apply for Loan</text>
+<path d="M252,403.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="307.0" y="396.0" class="l" text-anchor="middle">bell</text>
+<rect x="362" y="378" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="398" class="t" fill="#251F21">Notifications</text>
+<text x="376" y="415" class="s" fill="#65656F">Today / Yesterday / Earlier</text>
+<path d="M584,403.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="396.0" class="l" text-anchor="middle">tap item</text>
+<rect x="694" y="378" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="708" y="398" class="t" fill="#251F21">Linked record</text>
+<text x="708" y="415" class="s" fill="#65656F">payslip, expense, leave…</text>
+<path d="M252,403.0 H266 V469.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="462.0" class="l" text-anchor="middle">avatar</text>
+<rect x="362" y="444" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="464" class="t" fill="#251F21">My Profile</text>
+<text x="376" y="481" class="s" fill="#65656F">Employment · Personal · Bank</text>
+<path d="M584,469.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="462.0" class="l" text-anchor="middle">Edit contacts</text>
+<rect x="694" y="444" width="222" height="50" rx="12" fill="#FEF4E2" stroke="#E8A33A" stroke-width="1.4"/>
+<text x="708" y="464" class="t" fill="#251F21">Contact details</text>
+<text x="708" y="481" class="s" fill="#65656F">personal email, phone</text>
+<rect x="10" y="540" width="1580" height="182" rx="16" class="lane"/>
+<text x="26" y="562" class="lt">TAB 2 · LEAVE</text>
+<rect x="30" y="605.0" width="222" height="50" rx="12" fill="#6C3845" stroke="#4F2832" stroke-width="1.4"/>
+<text x="44" y="625.0" class="t" fill="#FFFFFF">My Leaves</text>
+<text x="44" y="642.0" class="s" fill="#E9DCE0">Requests | Balances | Calendar</text>
+<path d="M252,630.0 H266 V597.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="590.0" class="l" text-anchor="middle">New Request</text>
+<rect x="362" y="572" width="222" height="50" rx="12" fill="#FEF4E2" stroke="#E8A33A" stroke-width="1.4"/>
+<text x="376" y="592" class="t" fill="#251F21">New Leave Request</text>
+<text x="376" y="609" class="s" fill="#65656F">type, dates, reason, files</text>
+<path d="M252,630.0 H266 V663.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="656.0" class="l" text-anchor="middle">row</text>
+<rect x="362" y="638" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="658" class="t" fill="#251F21">Leave Request Details</text>
+<text x="376" y="675" class="s" fill="#65656F">balance, rejection reason</text>
+<path d="M584,663.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="656.0" class="l" text-anchor="middle">Edit (pending)</text>
+<rect x="694" y="638" width="222" height="50" rx="12" fill="#FEF4E2" stroke="#E8A33A" stroke-width="1.4"/>
+<text x="708" y="658" class="t" fill="#251F21">Edit Leave Request</text>
+<text x="708" y="675" class="s" fill="#65656F">or Delete</text>
+<rect x="10" y="734" width="1580" height="182" rx="16" class="lane"/>
+<text x="26" y="756" class="lt">TAB 3 · PAY</text>
+<rect x="30" y="799.0" width="222" height="50" rx="12" fill="#6C3845" stroke="#4F2832" stroke-width="1.4"/>
+<text x="44" y="819.0" class="t" fill="#FFFFFF">My Pay</text>
+<text x="44" y="836.0" class="s" fill="#E9DCE0">latest net pay + history</text>
+<path d="M252,824.0 H266 V791.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="784.0" class="l" text-anchor="middle">payslip row</text>
+<rect x="362" y="766" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="786" class="t" fill="#251F21">Payslip</text>
+<text x="376" y="803" class="s" fill="#65656F">earnings, deductions, net · Download</text>
+<path d="M252,824.0 H266 V857.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="850.0" class="l" text-anchor="middle">View all</text>
+<rect x="362" y="832" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="852" class="t" fill="#251F21">My Loans</text>
+<text x="376" y="869" class="s" fill="#65656F">status filter</text>
+<path d="M584,857.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="850.0" class="l" text-anchor="middle">row</text>
+<rect x="694" y="832" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="708" y="852" class="t" fill="#251F21">Loan Details</text>
+<text x="708" y="869" class="s" fill="#65656F">repayment schedule</text>
+<path d="M916,857.0 H1024" class="a" marker-end="url(#ah)"/>
+<text x="971.0" y="850.0" class="l" text-anchor="middle">Edit / Resubmit</text>
+<rect x="1026" y="832" width="222" height="50" rx="12" fill="#FEF4E2" stroke="#E8A33A" stroke-width="1.4"/>
+<text x="1040" y="852" class="t" fill="#251F21">New / Edit Loan</text>
+<text x="1040" y="869" class="s" fill="#65656F">amount, tenure, EMI preview</text>
+<rect x="10" y="928" width="1580" height="314" rx="16" class="lane"/>
+<text x="26" y="950" class="lt">TAB 4 · CLAIMS</text>
+<rect x="30" y="1059.0" width="222" height="50" rx="12" fill="#6C3845" stroke="#4F2832" stroke-width="1.4"/>
+<text x="44" y="1079.0" class="t" fill="#FFFFFF">My Claims</text>
+<text x="44" y="1096.0" class="s" fill="#E9DCE0">My Expenses | My Advances</text>
+<path d="M252,1084.0 H266 V985.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="978.0" class="l" text-anchor="middle">New Claim</text>
+<rect x="362" y="960" width="222" height="50" rx="12" fill="#FEF4E2" stroke="#E8A33A" stroke-width="1.4"/>
+<text x="376" y="980" class="t" fill="#251F21">Add Receipt</text>
+<text x="376" y="997" class="s" fill="#65656F">AI scan or Add manually</text>
+<path d="M584,985.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="978.0" class="l" text-anchor="middle">scanned</text>
+<rect x="694" y="960" width="222" height="50" rx="12" fill="#FEF4E2" stroke="#E8A33A" stroke-width="1.4"/>
+<text x="708" y="980" class="t" fill="#251F21">New Expense Claim</text>
+<text x="708" y="997" class="s" fill="#65656F">payroll or against advance</text>
+<path d="M252,1084.0 H266 V1051.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="1044.0" class="l" text-anchor="middle">expense row</text>
+<rect x="362" y="1026" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="1046" class="t" fill="#251F21">Expense Details</text>
+<text x="376" y="1063" class="s" fill="#65656F">settlement, attachments</text>
+<path d="M584,1051.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="1044.0" class="l" text-anchor="middle">Edit / Resubmit</text>
+<rect x="694" y="1026" width="222" height="50" rx="12" fill="#FEF4E2" stroke="#E8A33A" stroke-width="1.4"/>
+<text x="708" y="1056" class="t" fill="#251F21">Edit Expense Claim</text>
+<path d="M252,1084.0 H266 V1117.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="1110.0" class="l" text-anchor="middle">Request</text>
+<rect x="362" y="1092" width="222" height="50" rx="12" fill="#FEF4E2" stroke="#E8A33A" stroke-width="1.4"/>
+<text x="376" y="1112" class="t" fill="#251F21">Request Advance</text>
+<text x="376" y="1129" class="s" fill="#65656F">name, amount, purpose</text>
+<path d="M252,1084.0 H266 V1183.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="1176.0" class="l" text-anchor="middle">advance row</text>
+<rect x="362" y="1158" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="1178" class="t" fill="#251F21">Advance Details</text>
+<text x="376" y="1195" class="s" fill="#65656F">utilization, adjustments</text>
+<path d="M584,1183.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="1176.0" class="l" text-anchor="middle">File expense</text>
+<rect x="694" y="1158" width="222" height="50" rx="12" fill="#FEF4E2" stroke="#E8A33A" stroke-width="1.4"/>
+<text x="708" y="1178" class="t" fill="#251F21">New Expense Claim</text>
+<text x="708" y="1195" class="s" fill="#65656F">linked to advance</text>
+<rect x="10" y="1254" width="1580" height="446" rx="16" class="lane"/>
+<text x="26" y="1276" class="lt">TAB 5 · MORE</text>
+<rect x="30" y="1451.0" width="222" height="50" rx="12" fill="#6C3845" stroke="#4F2832" stroke-width="1.4"/>
+<text x="44" y="1471.0" class="t" fill="#FFFFFF">More</text>
+<text x="44" y="1488.0" class="s" fill="#E9DCE0">menu · badge = unread + approvals</text>
+<path d="M252,1476.0 H266 V1311.0 H360" class="a" marker-end="url(#ah)"/>
+<rect x="362" y="1286" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="1306" class="t" fill="#251F21">My Assets</text>
+<text x="376" y="1323" class="s" fill="#65656F">assigned + my requests</text>
+<path d="M584,1311.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="1304.0" class="l" text-anchor="middle">Browse</text>
+<rect x="694" y="1286" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="708" y="1306" class="t" fill="#251F21">Asset Store</text>
+<text x="708" y="1323" class="s" fill="#65656F">Request Asset sheet</text>
+<path d="M252,1476.0 H266 V1377.0 H360" class="a" marker-end="url(#ah)"/>
+<rect x="362" y="1352" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="1372" class="t" fill="#251F21">My ID Card</text>
+<text x="376" y="1389" class="s" fill="#65656F">QR · BLE UUID · Print</text>
+<path d="M252,1476.0 H266 V1443.0 H360" class="a" marker-end="url(#ah)"/>
+<rect x="362" y="1418" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="1438" class="t" fill="#251F21">Company Policies</text>
+<text x="376" y="1455" class="s" fill="#65656F">search, category</text>
+<path d="M584,1443.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="1436.0" class="l" text-anchor="middle">row</text>
+<rect x="694" y="1418" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="708" y="1438" class="t" fill="#251F21">Policy</text>
+<text x="708" y="1455" class="s" fill="#65656F">key points · View document</text>
+<path d="M252,1476.0 H266 V1509.0 H360" class="a" marker-end="url(#ah)"/>
+<rect x="362" y="1484" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="1504" class="t" fill="#251F21">Support Tickets</text>
+<text x="376" y="1521" class="s" fill="#65656F">status filter</text>
+<path d="M584,1509.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="1502.0" class="l" text-anchor="middle">Create Ticket</text>
+<rect x="694" y="1484" width="222" height="50" rx="12" fill="#FEF4E2" stroke="#E8A33A" stroke-width="1.4"/>
+<text x="708" y="1504" class="t" fill="#251F21">Create Ticket</text>
+<text x="708" y="1521" class="s" fill="#65656F">subject, category, priority</text>
+<path d="M916,1509.0 H1024" class="a" marker-end="url(#ah)"/>
+<text x="971.0" y="1502.0" class="l" text-anchor="middle">Submit</text>
+<rect x="1026" y="1484" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="1040" y="1504" class="t" fill="#251F21">Ticket</text>
+<text x="1040" y="1521" class="s" fill="#65656F">comments · history</text>
+<path d="M252,1476.0 H266 V1575.0 H360" class="a" marker-end="url(#ah)"/>
+<rect x="362" y="1550" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="1570" class="t" fill="#251F21">Settings</text>
+<text x="376" y="1587" class="s" fill="#65656F">change password</text>
+<path d="M584,1575.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="1568.0" class="l" text-anchor="middle">Sign Out</text>
+<rect x="694" y="1550" width="222" height="50" rx="12" fill="#F4ECEE" stroke="#6C3845" stroke-width="1.4"/>
+<text x="708" y="1580" class="t" fill="#251F21">Login</text>
+<path d="M252,1476.0 H266 V1641.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="1634.0" class="l" text-anchor="middle">also</text>
+<rect x="362" y="1616" width="222" height="50" rx="12" fill="#FFFFFF" stroke="#D9C8CC" stroke-width="1.4"/>
+<text x="376" y="1636" class="t" fill="#251F21">Profile · Notifications · My Loans</text>
+<text x="376" y="1653" class="s" fill="#65656F">same screens as above</text>
+<rect x="10" y="1712" width="1580" height="182" rx="16" class="lane"/>
+<text x="26" y="1734" class="lt">MANAGER / HR ONLY</text>
+<rect x="30" y="1777.0" width="222" height="50" rx="12" fill="#E8F1FE" stroke="#2A85F5" stroke-width="1.4"/>
+<text x="44" y="1797.0" class="t" fill="#251F21">Approvals</text>
+<text x="44" y="1814.0" class="s" fill="#65656F">Leave · Expenses · Advances · Loans</text>
+<path d="M252,1802.0 H266 V1769.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="1762.0" class="l" text-anchor="middle">row</text>
+<rect x="362" y="1744" width="222" height="50" rx="12" fill="#E8F1FE" stroke="#2A85F5" stroke-width="1.4"/>
+<text x="376" y="1764" class="t" fill="#251F21">Review Request</text>
+<text x="376" y="1781" class="s" fill="#65656F">details + attachments</text>
+<path d="M584,1769.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="1762.0" class="l" text-anchor="middle">Approve</text>
+<rect x="694" y="1744" width="222" height="50" rx="12" fill="#E8F1FE" stroke="#2A85F5" stroke-width="1.4"/>
+<text x="708" y="1764" class="t" fill="#251F21">Decided</text>
+<text x="708" y="1781" class="s" fill="#65656F">list updates</text>
+<path d="M252,1802.0 H266 V1835.0 H360" class="a" marker-end="url(#ah)"/>
+<text x="318.0" y="1828.0" class="l" text-anchor="middle">Reject</text>
+<rect x="362" y="1810" width="222" height="50" rx="12" fill="#E8F1FE" stroke="#2A85F5" stroke-width="1.4"/>
+<text x="376" y="1830" class="t" fill="#251F21">Reject sheet</text>
+<text x="376" y="1847" class="s" fill="#65656F">reason required</text>
+<path d="M584,1835.0 H692" class="a" marker-end="url(#ah)"/>
+<text x="639.0" y="1828.0" class="l" text-anchor="middle">Confirm Reject</text>
+<rect x="694" y="1810" width="222" height="50" rx="12" fill="#E8F1FE" stroke="#2A85F5" stroke-width="1.4"/>
+<text x="708" y="1840" class="t" fill="#251F21">Decided</text>
+</svg>
